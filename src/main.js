@@ -1,0 +1,16 @@
+import * as React from 'react';
+import {createRoot} from 'react-dom/client';
+import {Button} from '@astryxdesign/core/Button';
+import {Card} from '@astryxdesign/core';
+import {Theme} from '@astryxdesign/core/theme';
+import {neutralTheme} from '@astryxdesign/theme-neutral/built';
+import '@astryxdesign/theme-neutral/fonts.css';
+import '@astryxdesign/core/reset.css';
+import '@astryxdesign/core/astryx.css';
+import '@astryxdesign/theme-neutral/theme.css';
+import './style.css';
+import './engine.js';
+import './journey.js';
+import './ui.js';
+const root=createRoot(document.getElementById('root'));
+globalThis.mountGrowthFactory(React, node=>root.render(React.createElement(Theme,{theme:neutralTheme},node)),{Button,Card});

@@ -1,0 +1,21 @@
+{
+  "name": "growth-factory-prototype",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.4.1",
+    "@astryxdesign/theme-neutral": "0.4.1",
+    "@stylexjs/stylex": "latest",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
